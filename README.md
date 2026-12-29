@@ -1,4 +1,4 @@
-# Campus Climate and Sexual Misconduct at a Four-Year Undergraduate Institution
+# Campus Climate and Sexual Misconduct at an Undergraduate Institution
 
 **Findings from a 2024 survey and a comparison with 2022**
 
